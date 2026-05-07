@@ -1,0 +1,185 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background: #292929;
+    color: #878787;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* CARD */
+.card {
+    display: flex;
+    flex-direction: column;
+    background: #0f0f0f;
+    border-radius: 30px;
+    padding: 20px;
+    width: clamp(300px, 85vw, 500px);
+    margin: auto;
+}
+
+/* HERO (ONDE FICA A ANIMAÇÃO) */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 220px; /* IMPORTANTE: define altura fixa */
+    border-radius: 24px;
+    overflow: hidden; /* CORTA O CANVAS */
+    background: black;
+}
+
+/* CANVAS FICA PRESO DENTRO */
+.hero canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+}
+
+/* FORM */
+form {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+/* TEXTOS */
+h3, p {
+    font-weight: 500;
+}
+
+form h3 {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+/* INPUTS E BOTÕES */
+button,
+input {
+    height: 48px;
+    border-radius: 10px;
+    background: transparent;
+    color: inherit;
+    font-size: 16px;
+    width: 100%;
+    border: none;
+}
+
+input {
+    border: 1px solid rgba(255,255,255,0.16);
+    padding: 0 12px;
+}
+
+input::placeholder {
+    color: #444;
+}
+
+/* BOTÃO LOGIN */
+form > button[type="submit"] {
+    background: #564ec0;
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* SOCIAL */
+.socials {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #1c1c1b;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.social-btn:hover {
+    background: #2a2a2a;
+}
+
+.social-btn img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* DIVISOR */
+.or {
+    text-align: center;
+    position: relative;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+.or::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: rgba(255,255,255,0.16);
+    transform: translateY(-50%);
+}
+
+.or span {
+    background: #0f0f0f;
+    padding: 0 10px;
+}
+
+/* RESPONSIVO */
+@media (min-width: 640px) {
+    .card {
+        flex-direction: row;
+        width: clamp(300px, 90vw, 740px);
+        padding: 10px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 100%;
+        flex: 1;
+    }
+
+    form {
+        flex: 1;
+    }
+}
+
+.login {
+    width: 20px;
+    height: auto;
+}
+
+.login1 {
+    width: 20px;
+    height: auto;
+}
+
+#logofire {
+    width: 100px;
+    height: auto;
+    margin: 0 auto 20px auto;
+}
